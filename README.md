@@ -13,6 +13,10 @@ This template provides a minimal setup to get React working in Vite with HMR and
 ```js
  avatar image -> settings-> developer settings -> tokens (classics)
 ```
+* check while creating token 
+```js
+ repo and workflow
+```
 
 * and them in you project settup add this key/token
 ```js
